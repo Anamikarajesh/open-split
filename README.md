@@ -1,36 +1,85 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Open Split (SmartSplit)
 
-## Getting Started
+<div align="center">
+  <h3>💸 The Smartest Way to Split Expenses with Friends</h3>
+  <p>A modern, full-stack expense splitting platform built with Next.js 16 and Supabase.</p>
+</div>
 
-First, run the development server:
+---
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
-```
+![Dashboard Preview](public/readme-assets/dashboard.png)
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+## 🚀 Features
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+- **📊 Smart Dashboard**: Visual breakdown of your expenses and groups.
+- **👥 Group Management**: Create groups, invite friends via link, and manage members.
+- **💰 Expense Tracking**: Add expenses with category support, receipt uploads, and exact splits.
+- **🔄 Debt Simplification**: Smart algorithms to minimize the number of transactions needed to settle up.
+- **💬 Real-time Chat**: Discuss expenses and share GIFs directly in the group.
+- **🔐 Secure Auth**: Google OAuth integration via Supabase.
+- **📱 Responsive**: Beautiful glassmorphism UI that works on all devices.
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+## 🛠️ Tech Stack
 
-## Learn More
+- **Framework**: [Next.js 16](https://nextjs.org/) (App Router)
+- **Language**: [TypeScript](https://www.typescriptlang.org/)
+- **Styling**: Tailwind CSS + Framer Motion
+- **Backend**: [Supabase](https://supabase.com/) (PostgreSQL, Auth, Storage, Realtime)
+- **Deployment**: Vercel (recommended)
 
-To learn more about Next.js, take a look at the following resources:
+## 📸 Screenshots
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+| Dashboard | Login / Landing |
+|-----------|----------------|
+| ![Dashboard](public/readme-assets/dashboard.png) | ![Login](public/readme-assets/login.png) |
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+## 🏃‍♂️ Getting Started
 
-## Deploy on Vercel
+### Prerequisites
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+- Node.js 18+
+- A Supabase project
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+### Installation
+
+1. Clone the repository:
+   ```bash
+   git clone https://github.com/Anamikarajesh/open-split.git
+   cd open-split
+   ```
+
+2. Install dependencies:
+   ```bash
+   npm install
+   ```
+
+3. Set up environment variables:
+   Create a `.env.local` file with your Supabase credentials:
+   ```env
+   NEXT_PUBLIC_SUPABASE_URL=your_supabase_url
+   NEXT_PUBLIC_SUPABASE_ANON_KEY=your_supabase_anon_key
+   ```
+
+4. Run the development server:
+   ```bash
+   npm run dev
+   ```
+
+5. Open [http://localhost:3000](http://localhost:3000)
+
+## 🗄️ Database Schema
+
+The project uses Supabase. Run the SQL scripts in `supabase/schema.sql` to set up your database tables and RLS policies.
+
+- `profiles`: User data
+- `groups`: Expense groups
+- `expenses`: Expense records
+- `settlements`: Payment tracking
+
+## 🤝 Contributing
+
+Contributions are welcome! Please feel free to submit a Pull Request.
+
+## 📄 License
+
+This project is licensed under the MIT License.

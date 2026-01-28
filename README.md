@@ -27,11 +27,21 @@
 - **Backend**: [Supabase](https://supabase.com/) (PostgreSQL, Auth, Storage, Realtime)
 - **Deployment**: Vercel (recommended)
 
-## 📸 Screenshots
+## 📸 Gallery
 
-| Dashboard | Login / Landing |
-|-----------|----------------|
-| ![Dashboard](public/readme-assets/dashboard.png) | ![Login](public/readme-assets/login.png) |
+<div align="center">
+  <img src="public/readme-assets/dashboard.png" width="800" alt="Dashboard" />
+</div>
+
+<br />
+
+| Feature Preview | Feature Preview |
+|-----------------|-----------------|
+| ![Login](public/readme-assets/login.png) | ![Group View](public/readme-assets/shot3.png) |
+| ![Chat](public/readme-assets/shot4.png) | ![Add Expense](public/readme-assets/shot5.png) |
+| ![Profile](public/readme-assets/shot6.png) | ![Analytics](public/readme-assets/shot7.png) |
+| ![Mobile View](public/readme-assets/shot8.png) | ![Settle Up](public/readme-assets/shot9.png) |
+
 
 ## 🏃‍♂️ Getting Started
 
